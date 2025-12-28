@@ -136,7 +136,7 @@ Contributions are what make the open-source community such an amazing place to l
 
 2. **Clone your Fork**
 ```bash
-git clone [https://github.com/your-username/prime-gadgets.git](https://github.com/your-username/prime-gadgets.git)
+git clone https://github.com/your-username/prime-gadgets.git
 cd prime-gadgets
 
 ```
